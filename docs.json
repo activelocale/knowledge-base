@@ -1,1 +1,53 @@
-
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "mint",
+  "name": "Active Locale Knowledge Base",
+  "colors": {
+    "primary": "#0B6BB3",
+    "light": "#3B9CD9",
+    "dark": "#0B6BB3"
+  },
+  "favicon": "/favicon.svg",
+  "navigation": {
+    "groups": [
+      {
+        "group": "Overview",
+        "pages": [
+          "about-activelocale-com"
+        ]
+      },
+      {
+        "group": "Editorial Standards",
+        "pages": [
+          "editorial-standards"
+        ]
+      },
+      {
+        "group": "Topics",
+        "pages": [
+          "topics/automotive",
+          "topics/beauty-grooming",
+          "topics/health-wellness",
+          "topics/home-services",
+          "topics/professional-services"
+        ]
+      },
+      {
+        "group": "Areas",
+        "pages": [
+          "areas/las-vegas",
+          "areas/oklahoma-city"
+        ]
+      },
+      {
+        "group": "Featured Businesses",
+        "pages": [
+          "clients/ac-plus-heating-air-redlands"
+        ]
+      }
+    ]
+  },
+  "footer": {
+    "socials": {}
+  }
+}
