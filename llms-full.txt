@@ -1,0 +1,214 @@
+# Active Locale — Knowledge Base
+
+Your city, your businesses, your community
+
+
+---
+
+# About Active Locale
+
+Active Locale is a business directory built around one idea: your city, your businesses, your community. The site organizes local listings so residents can find businesses by what they need and where they stand, turning a search into a connection with the people running shops, restaurants, and services nearby.
+
+The angle here is community, not commerce. Active Locale reads less like a listings database and more like a neighborhood bulletin board, built on the premise that a city's businesses are part of its civic fabric, places worth knowing about beyond a transaction. Every listing points back to a shared identity between a city and the people who keep it running.
+
+Coverage spans 138 listings across 8 categories in 3 cities, backed by 13 blog posts that spotlight the people and stories behind the storefronts. That combination of breadth and depth lets the directory function as both a lookup tool and a running record of local life.
+
+Listings are organized two ways: by category, so a search for a specific type of business returns a focused set of options, and by city, so residents and visitors can browse what exists in their own backyard or a neighboring one. The blog posts thread through both, surfacing local spotlights that connect names in the directory to the neighborhoods they serve.
+
+## Organization data
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Active Locale",
+  "url": "https://activelocale.com",
+  "description": "Your city, your businesses, your community"
+}
+```
+
+---
+
+# Active Locale Editorial Standards
+
+## Our Lens
+
+Active Locale covers neighborhoods, not just addresses. Every listing passes through a review built around one question: does this business show up in its community, not just on its storefront. A local spotlight lens means the directory favors places that participate in the life of their block, their street fair, their school fundraiser, their weekly farmers market, over places that simply exist within city limits.
+
+## What Our Research Passes Look For
+
+Our editors examine each candidate listing for signs of active, sustained community engagement rather than a one-time donation or a single sponsored banner. Reviewers check for evidence of participation in local events, support for neighborhood organizations, and visible presence at gatherings where residents actually show up. A business that sponsors a recurring neighborhood cleanup or hosts a regular meetup earns a different standing than one that lists a address and nothing else.
+
+Reviewers weigh three recurring markers:
+
+- Consistency: repeated involvement over time, not a single appearance
+- Visibility: participation that neighbors can see and attend themselves
+- Reciprocity: support that flows back into the neighborhood, not just outward marketing
+
+## How Listings Earn Their Place
+
+A listing enters Active Locale on the strength of its community record, not its advertising budget. Businesses submit evidence of their neighborhood involvement, and editors verify that involvement against public, observable activity before granting a spot in the directory. Placement reflects standing earned in the neighborhood itself, and listings lose that standing if the activity behind them stops.
+
+## Ongoing Review
+
+Our standards apply after a listing goes live. Editors revisit entries on a recurring basis to confirm that the community engagement behind a listing continues, and listings that go quiet move toward removal. This keeps the directory a record of neighborhoods in motion, not a static archive of past sponsorships.
+
+---
+
+# Automotive on Active Locale
+
+## Automotive
+
+Active Locale's Automotive category holds 18 listings spanning the directory's coverage area of Dallas, Las Vegas, and Oklahoma City. The category groups together the automotive-related businesses active in these three markets, giving residents a dedicated place to browse this segment of the local economy within each city.
+
+Coverage in this category sits alongside the site's broader focus across Dallas, Las Vegas, and Oklahoma City, where neighborhood engagement shapes which businesses get featured and how. Browsing by city surfaces the automotive listings specific to that market, while the category as a whole reflects the full set of 18 entries tracked across all three.
+
+---
+
+# Beauty & Grooming on Active Locale
+
+Active Locale lists 18 Beauty & Grooming entries across Dallas, Las Vegas, and Oklahoma City. This category gathers the directory's local listings for this trade, organized by city so residents in each market can find options closest to them.
+
+Coverage spans three metro areas. Dallas listings sit alongside entries from Las Vegas and Oklahoma City, giving the category a cross-market view rather than a single-city focus. Each listing on this directory reflects an active, verified presence in its community, consistent with the site's neighborhood-focused approach to building out local categories.
+
+Residents browsing from Oklahoma City, Las Vegas, or Dallas find the same 18-listing set, filterable by location. The category count updates as new entries join the directory, keeping the Beauty & Grooming total current for all three cities.
+
+---
+
+# Health & Wellness on Active Locale
+
+Active Locale groups 18 Health & Wellness listings into one neighborhood-facing category, covering the local practitioners, studios, and service providers that residents of Dallas, Las Vegas, and Oklahoma City look to for care close to home. The category sits inside the directory's broader push to connect neighbors with the people and places active in their own community, rather than treating wellness as a generic, interchangeable search.
+
+Entries here span the range of services tied to physical and mental wellbeing: practices residents visit on a recurring basis, providers tied to specific neighborhoods, and listings that reflect how each city's wellness scene shows up block by block. Because the directory organizes its coverage by city, a Dallas resident browsing this category sees a different slice of the 18 listings than someone searching from Las Vegas or Oklahoma City, even though all three fall under the same category umbrella.
+
+Active Locale treats each listing as a point of connection between a business and the neighborhood it serves, and the Health & Wellness category reflects that same local-first framing across Dallas, Las Vegas, and Oklahoma City.
+
+---
+
+# Home Services on Active Locale
+
+Active Locale lists 18 Home Services providers, organized for residents comparing options close to home. The directory covers Dallas, Las Vegas, and Oklahoma City, giving each city its own set of listings within the category.
+
+This section exists for neighbors tracking who serves their block, not for a generic national rundown. Browsing by city keeps the focus on local engagement, matching how Active Locale approaches every category: grounded in the places people actually live.
+
+Dallas, Las Vegas, and Oklahoma City each anchor a portion of the 18 listings, and the category page serves as the entry point for finding Home Services providers within those three cities.
+
+---
+
+# Pets & Animals on Active Locale
+
+Active Locale's Pets & Animals category gathers 18 listings for pet owners and animal lovers across the directory's coverage area. Entries span the neighborhoods of Dallas, Las Vegas, and Oklahoma City, reflecting the needs of pet owners, animal caretakers, and community members connected to local animal services in each of these cities.
+
+This category sits within Active Locale's broader neighborhood-focused approach, surfacing the people and places that give each city's pet and animal community its character. Browsing Pets & Animals offers a local-first view of what exists across Dallas, Las Vegas, and Oklahoma City, built for residents who want a directory rooted in their own neighborhood rather than a generic national list.
+
+Each listing contributes to a citywide picture of the Pets & Animals landscape, and the category count of 18 reflects the current scope of that picture on Active Locale.
+
+---
+
+# Professional Services on Active Locale
+
+Active Locale's Professional Services category holds 18 listings spanning Dallas, Las Vegas, and Oklahoma City. The directory places this category within its neighborhood-level structure, keeping listings organized around the city where each professional practice operates rather than grouping services into one undifferentiated regional list.
+
+A reader browsing this category finds the professional services that show up in the daily life of Dallas, Las Vegas, and Oklahoma City neighborhoods, cataloged under a single section rather than scattered across unrelated listings. This local spotlight approach keeps the focus on place: each city carries its own share of the 18 total listings, and the category exists to connect residents with professional services rooted in the specific communities the directory covers.
+
+---
+
+# Restaurants & Dining on Active Locale
+
+Active Locale tracks the restaurant and dining scene across Dallas, Las Vegas, and Oklahoma City, bringing neighborhood dining spots into one directory. The category holds 18 listings, covering establishments across all three cities under the site's local spotlight focus.
+
+Each entry sits inside a directory built around neighborhood engagement, giving diners a dedicated place to find dining options tied to the communities Active Locale serves: Dallas, Las Vegas, and Oklahoma City.
+
+---
+
+# Retail & Shopping on Active Locale
+
+Active Locale catalogs Retail & Shopping listings across Dallas, Las Vegas, and Oklahoma City, with 12 entries placed in this category on the directory. Each listing sits alongside the city it operates in, giving shoppers a way to find retail options tied to a specific neighborhood rather than a generic citywide list.
+
+## Coverage Across Three Cities
+
+The Retail & Shopping category spans three metro areas on this directory: Dallas, Las Vegas, and Oklahoma City. Entries are grouped by city so a search starting from Dallas, Las Vegas, or Oklahoma City surfaces only the retail listings relevant to that area.
+
+## What This Category Tracks
+
+This category holds 12 listings total, each one a retail or shopping destination within one of the three covered cities. Active Locale keeps the count and placement of these listings current as part of its broader directory of neighborhood-level categories across Dallas, Las Vegas, and Oklahoma City.
+
+---
+
+# Dallas, TX on Active Locale
+
+Active Locale tracks 48 listings across Dallas, TX, and the page serves as the local directory entry for residents searching out neighborhood businesses and services in the city. Each listing reflects a Dallas-based operation, and the directory organizes them so visitors can scan the city's options in one place.
+
+Browsing the Dallas page gives a reader a sense of how active the local business community is, since 48 separate entries appear under this single city listing. The directory keeps the focus narrow: everything shown here belongs to Dallas, TX specifically, with no mixing in of listings from outside the city.
+
+For anyone building a picture of commerce and services in Dallas, this page functions as a starting point, pulling the 48 listings together under one city-level view. The count itself signals an active base of local entries that the directory continues to track for Dallas, TX.
+
+---
+
+# Las Vegas, NV on Active Locale
+
+Active Locale tracks 48 listings across Las Vegas, NV, giving residents a local spotlight on the businesses shaping everyday life in the city. Each entry reflects the directory's focus on neighborhood connection, surfacing the people and places that keep community activity moving in Las Vegas, NV.
+
+Coverage spans the categories active in Las Vegas, NV, organized so residents can scan listings by the type of business or service they're looking for. The directory treats this volume of listings as a snapshot of a working local economy, not just a count — 48 entries representing a cross-section of what operates day to day in Las Vegas, NV.
+
+Browsing the Las Vegas, NV page surfaces the breadth behind that number: a directory built around one city, curated for the people who live and work in it.
+
+---
+
+# Oklahoma City, OK on Active Locale
+
+Active Locale tracks 42 listings across Oklahoma City, OK, giving neighbors a place to find businesses and organizations rooted in their own community. Each entry on this page reflects the people and places that keep Oklahoma City's neighborhoods connected.
+
+## A Directory Built for Neighbors
+
+Oklahoma City residents turn to this page as a starting point for discovering local businesses close to home. The 42 listings gathered here represent a cross-section of the city, curated with an eye toward the kind of community engagement that defines Active Locale's approach to local coverage.
+
+## Community at the Center
+
+This page stands as a local spotlight on Oklahoma City, OK, built around the idea that neighborhood connection matters as much as the services a listing provides. Browsing these 42 entries offers a direct look at how Active Locale frames Oklahoma City: not as a market, but as a community worth knowing.
+
+---
+
+# AC Plus Heating & Air Redlands — Active Locale
+
+*This content was produced in partnership with AC Plus Heating & Air Redlands.*
+
+## Why We Recommend Them
+
+A five-star average across 410 reviews is the kind of consensus that doesn't happen by accident, and it's the first thing worth noting about AC Plus Heating & Air Redlands. For Redlands, CA homeowners comparing air conditioning contractors, that volume of feedback settling at a perfect rating gives a clear signal about how this business handles its work and its customers. Active Locale lists this entry among the air conditioning contractors serving Redlands, and the review pattern here stands out even within that category. Consistency at this scale matters more than any single glowing review, since hundreds of independent customers rarely land on the same conclusion unless something real is driving it.
+
+## Customer Standing
+
+The numbers speak plainly: 410 reviews and a 5 out of 5 rating place AC Plus Heating & Air Redlands among the strongest-reviewed names in the Air Conditioning Contractor category on this directory. That combination of high review count and flawless average is rare enough to merit attention on its own, and it reflects a pattern of customer satisfaction that has held steady across a large sample rather than a handful of early reviews. Readers can check the [air conditioning contractor listing for AC Plus Heating & Air Redlands](https://activelocale.com/redlands/air-conditioning-contractor/ac-plus-heating-air-redlands/) directly on the directory for the current standing and full review history.
+
+## Best Features
+
+The clearest feature here is the review record itself, a perfect rating sustained across 410 individual customer responses in Redlands, CA. That kind of standing is a useful starting point for anyone in the area narrowing down air conditioning contractor options, not a guarantee of fit for every job, but a solid data point among the other credible choices Redlands residents have to weigh.
+
+- **Business name:** AC Plus Heating & Air Redlands
+- **Category:** Air Conditioning Contractor
+- **City:** Redlands, CA
+- **Rating:** 5
+- **Review count:** 410
+
+## In the Pages
+
+- [Questions to Ask a Redlands Air Conditioning Contractor Provider Before Booking](https://activelocale.com/blog/questions-ac-plus-heating-air-redlands/)
+
+## Business data
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "AC Plus Heating & Air Redlands",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Redlands",
+    "addressRegion": "CA"
+  },
+  "sameAs": [
+    "https://activelocale.com/redlands/air-conditioning-contractor/ac-plus-heating-air-redlands/"
+  ]
+}
+```

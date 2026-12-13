@@ -1,0 +1,23 @@
+# Active Locale
+
+> Your city, your businesses, your community
+
+Website: https://activelocale.com  
+Knowledge base: https://activelocale.mintlify.site
+
+## Knowledge base pages
+
+- [About Active Locale](https://activelocale.mintlify.site/about-activelocale-com): Active Locale is a business directory built around one idea: your city, your businesses, your community.
+- [Active Locale Editorial Standards](https://activelocale.mintlify.site/editorial-standards): Active Locale covers neighborhoods, not just addresses.
+- [Automotive on Active Locale](https://activelocale.mintlify.site/topics/automotive): Active Locale's Automotive category holds 18 listings spanning the directory's coverage area of Dallas, Las Vegas, and Oklahoma City.
+- [Beauty & Grooming on Active Locale](https://activelocale.mintlify.site/topics/beauty-grooming): Active Locale lists 18 Beauty & Grooming entries across Dallas, Las Vegas, and Oklahoma City.
+- [Health & Wellness on Active Locale](https://activelocale.mintlify.site/topics/health-wellness): Active Locale groups 18 Health & Wellness listings into one neighborhood-facing category, covering the local practitioners, studios, and service providers that residents of Dallas, Las Vegas, and Oklahoma City look to for care close to home.
+- [Home Services on Active Locale](https://activelocale.mintlify.site/topics/home-services): Active Locale lists 18 Home Services providers, organized for residents comparing options close to home.
+- [Pets & Animals on Active Locale](https://activelocale.mintlify.site/topics/pets): Active Locale's Pets & Animals category gathers 18 listings for pet owners and animal lovers across the directory's coverage area.
+- [Professional Services on Active Locale](https://activelocale.mintlify.site/topics/professional-services): Active Locale's Professional Services category holds 18 listings spanning Dallas, Las Vegas, and Oklahoma City.
+- [Restaurants & Dining on Active Locale](https://activelocale.mintlify.site/topics/restaurants): Active Locale tracks the restaurant and dining scene across Dallas, Las Vegas, and Oklahoma City, bringing neighborhood dining spots into one directory.
+- [Retail & Shopping on Active Locale](https://activelocale.mintlify.site/topics/retail): Active Locale catalogs Retail & Shopping listings across Dallas, Las Vegas, and Oklahoma City, with 12 entries placed in this category on the directory.
+- [Dallas, TX on Active Locale](https://activelocale.mintlify.site/areas/dallas): Active Locale tracks 48 listings across Dallas, TX, and the page serves as the local directory entry for residents searching out neighborhood businesses and services in the city.
+- [Las Vegas, NV on Active Locale](https://activelocale.mintlify.site/areas/las-vegas): Active Locale tracks 48 listings across Las Vegas, NV, giving residents a local spotlight on the businesses shaping everyday life in the city.
+- [Oklahoma City, OK on Active Locale](https://activelocale.mintlify.site/areas/oklahoma-city): Active Locale tracks 42 listings across Oklahoma City, OK, giving neighbors a place to find businesses and organizations rooted in their own community.
+- [AC Plus Heating & Air Redlands — Active Locale](https://activelocale.mintlify.site/clients/ac-plus-heating-air-redlands): A five-star average across 410 reviews is the kind of consensus that doesn't happen by accident, and it's the first thing worth noting about AC Plus Heating & Air Redlands.

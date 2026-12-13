@@ -29,12 +29,16 @@
           "topics/beauty-grooming",
           "topics/health-wellness",
           "topics/home-services",
-          "topics/professional-services"
+          "topics/pets",
+          "topics/professional-services",
+          "topics/restaurants",
+          "topics/retail"
         ]
       },
       {
         "group": "Areas",
         "pages": [
+          "areas/dallas",
           "areas/las-vegas",
           "areas/oklahoma-city"
         ]
